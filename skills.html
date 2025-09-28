@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Cv en ligne - Compétences</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+
+<body>
+
+    <header>
+        <ul class="hotbar">
+            <li><a href="skills.html">Compétences</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">A propos</a></li>
+            <li><a href="experience.html">Expériences</a></li>
+            <li><a href="home.html"><i class="fa-solid fa-house"></i></a></li>
+        </ul>
+    </header>
+
+    <section id="skills">
+        <h3><i class="fa-solid fa-code"></i> Compétences</h3>
+        <ul class="skill-list">
+            <li>
+                <div class="skill-item">
+                    <img src="image/codeg1.png" alt="Code G" class="skill-icon">
+                    <span class="skill-name">Code G</span>
+                </div>
+                <div class="skill-bar" data-level="20%"></div>
+            </li>
+            <li>
+                <div class="skill-item">
+                    <img src="image/codem2.png" alt="Code M" class="skill-icon">
+                    <span class="skill-name">Code M</span>
+                </div>
+                <div class="skill-bar" data-level="30%"></div>
+            </li>
+            <li>
+                <div class="skill-item">
+                    <img src="image/html5.png" alt="HTML" class="skill-icon">
+                    <span class="skill-name">HTML</span>
+                </div>
+                <div class="skill-bar" data-level="20%"></div>
+            </li>
+            <li>
+                <div class="skill-item">
+                    <img src="image/css3.png" alt="CSS" class="skill-icon">
+                    <span class="skill-name">CSS</span>
+                </div>
+                <div class="skill-bar" data-level="15%"></div>
+            </li>
+            <li>
+                <div class="skill-item">
+                    <img src="image/github4.png" alt="GitHub" class="skill-icon">
+                    <span class="skill-name">Git (bases)</span>
+                </div>
+                <div class="skill-bar" data-level="50%"></div>
+            </li>
+            <li>
+                <div class="skill-item">
+                    <img src="image/python6.png" alt="Python" class="skill-icon">
+                    <span class="skill-name">Python (bases)</span>
+                </div>
+                <div class="skill-bar" data-level="45%"></div>
+            </li>
+        </ul>
+    </section>
+
+    <script>
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('loaded');
+            const bars = document.querySelectorAll('.skill-bar');
+            bars.forEach(bar => {
+                bar.style.setProperty('--level', bar.dataset.level);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
